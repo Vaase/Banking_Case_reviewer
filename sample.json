@@ -1,0 +1,109 @@
+[
+    {
+        "name": "Customer A",
+        "dob": "1990-01-01",
+        "identity_number": "DEMO-001",
+        "address": "Demo street 1",
+        "employment": "Demo company",
+        "document_name": "Customer A",
+        "document_dob": "1990-01-01",
+        "document_identity": "DEMO-001",
+        "document_address": "Demo Street 1",
+        "documents": [
+            "identity",
+            "address",
+            "employment"
+
+        ],
+        "pep": false,
+        "sanctions_match": false,
+        "high_risk_jurisdiction": false,
+        "source_of_funds_verified": true
+    },
+    {
+        "name": "Customer A",
+        "dob":"1990-01-01",
+        "identity_number": "DEMO-001",
+        "address":"Demo street 1",
+        "employment": "Demo company",
+        "document_name": "Customer A",
+        "document_dob": "1990-01-01",
+        "document_identity": "DEMO-001",
+        "document_address": "Demo Street 1",
+        "documents": [],
+        "pep": false,
+        "sanctions_match": false,
+        "high_risk_jurisdiction": false,
+        "source_of_funds_verified": true
+
+
+
+    },
+    {
+         "name": "Customer A",
+        "dob": "1990-01-01",
+        "identity_number": "DEMO-001",
+        "address": "Demo street 1",
+        "employment": "Demo company",
+        "document_name": "Customer B",
+        "document_dob": "1990-01-01",
+        "document_identity": "DEMO-001",
+        "document_address": "Demo Street 1",
+        "documents": [
+            "identity",
+            "address",
+            "employment"
+
+        ],
+        "pep": false,
+        "sanctions_match": false,
+        "high_risk_jurisdiction": false,
+        "source_of_funds_verified": true
+    },
+    
+    {
+        "name": "Customer A",
+        "dob": "1990-01-01",
+        "identity_number": "DEMO-001",
+        "address": "Demo street 1",
+        "employment": "Demo company",
+        "document_name": "Customer A",
+        "document_dob": "1990-01-01",
+        "document_identity": "DEMO-001",
+        "document_address": "Demo Street 1",
+        "documents": [
+            "identity",
+            "address",
+            "employment"
+
+        ],
+        "pep": true,
+        "sanctions_match": false,
+        "high_risk_jurisdiction": false,
+        "source_of_funds_verified": true
+    },
+    
+    {
+        "name": "Customer A",
+        "dob": "1990-01-01",
+        "identity_number": "DEMO-001",
+        "address": "Demo street 1",
+        "employment": "Demo company",
+        "document_name": "Customer A",
+        "document_dob": "1990-01-01",
+        "document_identity": "DEMO-001",
+        "document_address": "Demo Street 1",
+        "documents": [
+            "identity",
+            "address",
+            "employment"
+
+        ],
+        "pep": false,
+        "sanctions_match": false,
+        "high_risk_jurisdiction": false,
+        "source_of_funds_verified": true,
+        "Confirmed_fraud": true
+    }
+    
+]
